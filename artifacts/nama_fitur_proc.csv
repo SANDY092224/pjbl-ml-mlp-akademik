@@ -1,0 +1,108 @@
+fitur
+Application order
+Previous qualification (grade)
+Admission grade
+Age at enrollment
+Curricular units 1st sem (credited)
+Curricular units 1st sem (enrolled)
+Curricular units 1st sem (evaluations)
+Curricular units 1st sem (approved)
+Curricular units 1st sem (grade)
+Curricular units 1st sem (without evaluations)
+Curricular units 2nd sem (credited)
+Curricular units 2nd sem (enrolled)
+Curricular units 2nd sem (evaluations)
+Curricular units 2nd sem (approved)
+Curricular units 2nd sem (grade)
+Curricular units 2nd sem (without evaluations)
+Unemployment rate
+Inflation rate
+GDP
+Marital status_1
+Marital status_2
+Marital status_4
+Marital status_infrequent_sklearn
+Application mode_1
+Application mode_7
+Application mode_17
+Application mode_18
+Application mode_39
+Application mode_42
+Application mode_43
+Application mode_44
+Application mode_51
+Application mode_infrequent_sklearn
+Course_171
+Course_8014
+Course_9003
+Course_9070
+Course_9085
+Course_9119
+Course_9130
+Course_9147
+Course_9238
+Course_9254
+Course_9500
+Course_9556
+Course_9670
+Course_9773
+Course_9853
+Course_9991
+Course_infrequent_sklearn
+Daytime/evening attendance_0
+Daytime/evening attendance_1
+Previous qualification_1
+Previous qualification_3
+Previous qualification_19
+Previous qualification_39
+Previous qualification_infrequent_sklearn
+Nacionality_1
+Nacionality_infrequent_sklearn
+Mother's qualification_1
+Mother's qualification_2
+Mother's qualification_3
+Mother's qualification_4
+Mother's qualification_19
+Mother's qualification_34
+Mother's qualification_37
+Mother's qualification_38
+Mother's qualification_infrequent_sklearn
+Father's qualification_1
+Father's qualification_2
+Father's qualification_3
+Father's qualification_19
+Father's qualification_34
+Father's qualification_37
+Father's qualification_38
+Father's qualification_infrequent_sklearn
+Mother's occupation_0
+Mother's occupation_1
+Mother's occupation_2
+Mother's occupation_3
+Mother's occupation_4
+Mother's occupation_5
+Mother's occupation_6
+Mother's occupation_7
+Mother's occupation_9
+Mother's occupation_90
+Mother's occupation_infrequent_sklearn
+Father's occupation_0
+Father's occupation_1
+Father's occupation_2
+Father's occupation_3
+Father's occupation_4
+Father's occupation_5
+Father's occupation_6
+Father's occupation_7
+Father's occupation_8
+Father's occupation_9
+Father's occupation_10
+Father's occupation_90
+Father's occupation_infrequent_sklearn
+Displaced
+Educational special needs
+Debtor
+Tuition fees up to date
+Gender
+Scholarship holder
+International

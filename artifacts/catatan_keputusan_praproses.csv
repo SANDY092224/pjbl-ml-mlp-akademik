@@ -1,0 +1,11 @@
+aspek,keputusan,alasan,catatan kelompok
+Data hilang,Tidak ada imputasi bila hasil bagian 3.1 menunjukkan 0 nilai hilang,"Tidak ada yang perlu diisi; jika ada, imputasi dipelajari dari data latih saja",
+Duplikat,Dibiarkan/dihapus sesuai hasil bagian 3.1,"Jika ada duplikat, bisa membuat data uji mirip data latih (kebocoran tak langsung)",
+Pencilan,Tidak dihapus,"Nilai tampak wajar secara domain (mis. usia masuk lebih tua); menghapusnya membuang kasus nyata. StandardScaler dipakai, bukan Min-Max, agar tidak terlalu terdistorsi pencilan",
+Kolom nominal bersandi angka,"One-hot encoding, kategori <1% digabung (infrequent), kategori baru di data uji diabaikan",Kode angka tidak punya urutan; label encoding akan menyesatkan MLP. Penggabungan kategori jarang mengurangi jumlah kolom dan overfitting,
+Kolom biner,Dibiarkan 0/1,Sudah dalam bentuk yang cocok,
+Fitur numerik,StandardScaler (fit dari data latih),"MLP peka terhadap skala fitur; skala antarfitur sangat berbeda (nilai, jumlah mata kuliah, GDP, dll.)",
+Pembagian data,"80:20, stratified, random_state=42, dilakukan sebelum scaling/encoding",Mencegah data leakage dan menjaga proporsi kelas,
+Ketidakseimbangan kelas,"Tidak ada resampling di Tahap 2; ditangani di Tahap 3 hanya pada data latih (mis. bobot kelas pada baseline, oversampling di dalam lipatan validasi silang untuk MLP)","Resampling sebelum split akan membocorkan sampel duplikat ke data uji. MLPClassifier scikit-learn tidak punya class_weight, jadi perlu strategi lain",
+Seleksi fitur,"Belum dilakukan, semua fitur dipertahankan",Seleksi berdasar data uji bisa menyebabkan leakage; pentingnya fitur dianalisis setelah model dilatih (Tahap 3),
+"Fitur sensitif (gender, status pernikahan, kebangsaan, kebutuhan khusus)","Dipertahankan untuk eksperimen, dibahas di bagian etika laporan",Perlu didiskusikan apakah model layak memakai fitur ini; evaluasi per kelompok bisa jadi analisis tambahan,
