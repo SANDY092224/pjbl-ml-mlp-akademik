@@ -1,38 +1,38 @@
 fitur,kelompok,dtype,n_unik,min,maks,deskripsi
-Marital status,nominal (kode),int64,6,1,6,
-Application mode,nominal (kode),int64,18,1,57,
-Application order,numerik,int64,8,0,9,
-Course,nominal (kode),int64,17,33,9991,
-Daytime/evening attendance,nominal (kode),int64,2,0,1,
-Previous qualification,nominal (kode),int64,17,1,43,
-Previous qualification (grade),numerik,float64,101,95.0,190.0,
-Nacionality,nominal (kode),int64,21,1,109,
-Mother's qualification,nominal (kode),int64,29,1,44,
-Father's qualification,nominal (kode),int64,34,1,44,
-Mother's occupation,nominal (kode),int64,32,0,194,
-Father's occupation,nominal (kode),int64,46,0,195,
-Admission grade,numerik,float64,620,95.0,190.0,
-Displaced,biner,int64,2,0,1,
-Educational special needs,biner,int64,2,0,1,
-Debtor,biner,int64,2,0,1,
-Tuition fees up to date,biner,int64,2,0,1,
-Gender,biner,int64,2,0,1,
-Scholarship holder,biner,int64,2,0,1,
-Age at enrollment,numerik,int64,46,17,70,
-International,biner,int64,2,0,1,
-Curricular units 1st sem (credited),numerik,int64,21,0,20,
-Curricular units 1st sem (enrolled),numerik,int64,23,0,26,
-Curricular units 1st sem (evaluations),numerik,int64,35,0,45,
-Curricular units 1st sem (approved),numerik,int64,23,0,26,
-Curricular units 1st sem (grade),numerik,float64,805,0.0,18.875,
-Curricular units 1st sem (without evaluations),numerik,int64,11,0,12,
-Curricular units 2nd sem (credited),numerik,int64,19,0,19,
-Curricular units 2nd sem (enrolled),numerik,int64,22,0,23,
-Curricular units 2nd sem (evaluations),numerik,int64,30,0,33,
-Curricular units 2nd sem (approved),numerik,int64,20,0,20,
-Curricular units 2nd sem (grade),numerik,float64,786,0.0,18.571428571428573,
-Curricular units 2nd sem (without evaluations),numerik,int64,10,0,12,
-Unemployment rate,numerik,float64,10,7.6,16.2,
-Inflation rate,numerik,float64,9,-0.8,3.7,
-GDP,numerik,float64,10,-4.06,3.51,
-Target,target,str,3,,,
+Marital status,nominal (kode),int64,6,1,6,"Status pernikahan (1 lajang, 2 menikah, 3 duda/janda, 4 bercerai, 5 hidup bersama tanpa menikah, 6 berpisah secara hukum)"
+Application mode,nominal (kode),int64,18,1,57,"Jalur pendaftaran mahasiswa (kode angka, mis. 1 = tahap 1 kuota umum, 39 = usia di atas 23 tahun, 42 = pindahan)"
+Application order,numerik,int64,8,0,9,Urutan pilihan program studi saat mendaftar (0 = pilihan pertama sampai 9 = pilihan terakhir)
+Course,nominal (kode),int64,17,33,9991,"Program studi yang diambil (kode angka, mis. 9119 = Teknik Informatika)"
+Daytime/evening attendance,nominal (kode),int64,2,0,1,"Waktu kuliah (1 = siang, 0 = malam)"
+Previous qualification,nominal (kode),int64,17,1,43,"Jenjang pendidikan sebelumnya (kode angka, mis. 1 = pendidikan menengah)"
+Previous qualification (grade),numerik,float64,101,95.0,190.0,Nilai kualifikasi sebelumnya (skala 0-200)
+Nacionality,nominal (kode),int64,21,1,109,"Kewarganegaraan (kode angka, mis. 1 = Portugal, 41 = Brasil)"
+Mother's qualification,nominal (kode),int64,29,1,44,Tingkat pendidikan ibu (kode angka)
+Father's qualification,nominal (kode),int64,34,1,44,Tingkat pendidikan ayah (kode angka)
+Mother's occupation,nominal (kode),int64,32,0,194,Pekerjaan ibu (kode angka)
+Father's occupation,nominal (kode),int64,46,0,195,Pekerjaan ayah (kode angka)
+Admission grade,numerik,float64,620,95.0,190.0,Nilai penerimaan mahasiswa (skala 0-200)
+Displaced,biner,int64,2,0,1,"Mahasiswa perantau yang tinggal jauh dari daerah asal (1 = ya, 0 = tidak)"
+Educational special needs,biner,int64,2,0,1,"Memiliki kebutuhan pendidikan khusus (1 = ya, 0 = tidak)"
+Debtor,biner,int64,2,0,1,"Memiliki tunggakan/utang ke institusi (1 = ya, 0 = tidak)"
+Tuition fees up to date,biner,int64,2,0,1,"Biaya kuliah dibayar tepat waktu (1 = ya, 0 = tidak)"
+Gender,biner,int64,2,0,1,"Jenis kelamin (1 = laki-laki, 0 = perempuan)"
+Scholarship holder,biner,int64,2,0,1,"Penerima beasiswa (1 = ya, 0 = tidak)"
+Age at enrollment,numerik,int64,46,17,70,Usia saat mendaftar (tahun)
+International,biner,int64,2,0,1,"Mahasiswa internasional (1 = ya, 0 = tidak)"
+Curricular units 1st sem (credited),numerik,int64,21,0,20,Jumlah mata kuliah semester 1 yang diakui (kredit)
+Curricular units 1st sem (enrolled),numerik,int64,23,0,26,Jumlah mata kuliah semester 1 yang diambil
+Curricular units 1st sem (evaluations),numerik,int64,35,0,45,Jumlah evaluasi/ujian pada semester 1
+Curricular units 1st sem (approved),numerik,int64,23,0,26,Jumlah mata kuliah semester 1 yang lulus
+Curricular units 1st sem (grade),numerik,float64,805,0.0,18.875,Rata-rata nilai semester 1 (skala 0-20)
+Curricular units 1st sem (without evaluations),numerik,int64,11,0,12,Jumlah mata kuliah semester 1 tanpa evaluasi
+Curricular units 2nd sem (credited),numerik,int64,19,0,19,Jumlah mata kuliah semester 2 yang diakui (kredit)
+Curricular units 2nd sem (enrolled),numerik,int64,22,0,23,Jumlah mata kuliah semester 2 yang diambil
+Curricular units 2nd sem (evaluations),numerik,int64,30,0,33,Jumlah evaluasi/ujian pada semester 2
+Curricular units 2nd sem (approved),numerik,int64,20,0,20,Jumlah mata kuliah semester 2 yang lulus
+Curricular units 2nd sem (grade),numerik,float64,786,0.0,18.571428571428573,Rata-rata nilai semester 2 (skala 0-20)
+Curricular units 2nd sem (without evaluations),numerik,int64,10,0,12,Jumlah mata kuliah semester 2 tanpa evaluasi
+Unemployment rate,numerik,float64,10,7.6,16.2,"Tingkat pengangguran (%), indikator makroekonomi"
+Inflation rate,numerik,float64,9,-0.8,3.7,"Tingkat inflasi (%), indikator makroekonomi"
+GDP,numerik,float64,10,-4.06,3.51,"Produk domestik bruto (PDB), indikator makroekonomi"
+Target,target,str,3,,,"Status akhir mahasiswa: Dropout (putus kuliah), Enrolled (masih terdaftar), Graduate (lulus)"

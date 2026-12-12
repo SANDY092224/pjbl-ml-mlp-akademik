@@ -12,4 +12,7 @@ Semua proses memakai `random_state=42`. Hasil tersimpan di `artifacts/` dan `fig
 Tahap 3 membutuhkan waktu lebih lama karena random search (30 kombinasi x 5 lipatan).
 
 ## Anggota dan pembagian tugas
-[isi kelompok]
+PROPOSAL - DEVINA RINDU MASHA 2401020143
+STUDI PUSTAKA,EXSPLORASI AWAL,EDA,PRA-PEMROSESAN - SANDY YAHYA 2401020139
+PEMODELAN,TUNING,EVALUASI - M.ISHRA DWI FIRMANSYAH 2401020153
+ANALISIS DAN DRAF LAPORAN - TEGUH HIDAYAT 2401020168
