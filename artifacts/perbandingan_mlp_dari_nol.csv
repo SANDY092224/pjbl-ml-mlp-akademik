@@ -1,0 +1,4 @@
+model,akurasi,f1_macro,roc_auc_ovr
+MLP dari nol (NumPy),0.7446,0.6851,0.8528
+MLPClassifier sklearn (arsitektur sama),0.7367,0.6866,0.842
+MLP hasil tuning,0.7537,0.6722,0.8753

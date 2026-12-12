@@ -1,0 +1,11 @@
+kolom,nilai,n,akurasi,f1_macro
+Gender,perempuan,570,0.76,0.657
+Gender,laki-laki,315,0.743,0.686
+International,bukan,861,0.755,0.672
+International,internasional,24,0.708,0.675
+Scholarship holder,tanpa beasiswa,680,0.732,0.673
+Scholarship holder,beasiswa,205,0.824,0.565
+Debtor,bukan debitur,771,0.752,0.663
+Debtor,debitur,114,0.763,0.691
+Displaced,tidak perantau,401,0.778,0.693
+Displaced,perantau,484,0.733,0.649
