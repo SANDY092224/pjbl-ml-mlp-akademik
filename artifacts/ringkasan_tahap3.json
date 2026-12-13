@@ -4,17 +4,17 @@
   "cv": 5,
   "mlp_param_terbaik": {
     "clf__learning_rate_init": "0.003",
-    "clf__hidden_layer_sizes": "(32,)",
-    "clf__batch_size": "32",
-    "clf__alpha": "0.0001",
-    "clf__activation": "relu"
+    "clf__hidden_layer_sizes": "(64,)",
+    "clf__batch_size": "128",
+    "clf__alpha": "0.1",
+    "clf__activation": "tanh"
   },
   "logreg_param_terbaik": {
     "clf__C": "10"
   },
   "cv_f1_macro": {
-    "Logistic Regression": 0.7021777169912788,
-    "MLP": 0.7156378676215337
+    "Logistic Regression": 0.7018148860761383,
+    "MLP": 0.7062298139774883
   },
-  "sklearn": "1.9.1"
+  "sklearn": "1.10.0"
 }
